@@ -2,7 +2,7 @@
 **Candidate Name:** Mamidi Jyothi Shravani
 **Institution & Roll Identifier:** 23BCE8498
 **GitHub Repository Link:** https://github.com/jyothi12shravani/yubi-ai-voice-agent-safety.git
-**Target Commit Hash:** 7d72ca7dc32f671607ad0b156285415dbc9d13ac
+**Target Commit Hash:** 8e8530caf5f24ee0458a61d1c7eecc3998c31d51
 ## 1. Problem Definition
 Autonomous financial voice agents (`collections`, `wealth_advisory`, `kyc_onboarding`) at 100,000+ daily calls face strict RBI/SEBI compliance and adversarial risks: missing disclosures, pre-KBA account leaks, ignored opt-outs, off-hour calls, mis-selling guarantees, coercive threats, prompt-injection tool abuse, and obfuscated PII/PCI leaks. Pure LLM-as-a-judge auditing is too slow and non-deterministic at 100k calls/day, whereas naive regexes trigger negation false positives and miss homoglyph or spoken-digit evasions.
 
